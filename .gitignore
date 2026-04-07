@@ -54,3 +54,8 @@ status2.txt
 git_info.txt
 git_init.txt
 git_out.txt
+git*.txt
+
+# Personal notes (not for repo)
+ONBOARDING.md
+taskk/ONBOARDING.md
